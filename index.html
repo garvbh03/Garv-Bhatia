@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Garv Bhatia</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Garv Bhatia</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <a href="https://www.linkedin.com/in/garv-bhatia-5b000b262/" target="_blank" rel="noopener noreferrer">
+        LinkedIn
+      </a>
+    </nav>
+  </header>
+
+  <!-- Hero section with background integration -->
+  <section class="hero">
+    <div class="hero-overlay">
+      <h2>Business Analyst & Web Enthusiast</h2>
+      <p>Turning ideas into structured requirements, documents, and user-focused experiences.</p>
+    </div>
+  </section>
+
+  <!-- About section with sticky photo -->
+  <section id="about">
+    <div class="about-text">
+      <h2>About Me</h2>
+      <p>
+        I have a core background in Commerce, complemented by business analysis training at Ziphertech.
+        I’m currently working as a Business Analyst at OneAim IT Solutions, where I contribute to client
+        requirement gathering, project alignment, and documentation using tools like Axure RP and Google Sheets.
+        My strengths include translating business needs into clear user stories and improving communication flows
+        to support project goals.
+      </p>
+      <p>
+        At OneAim IT Solutions, I actively facilitate daily stand-ups, maintain strong client relationships
+        through regular follow-ups, and ensure timely communication. I’m skilled in creating detailed meeting
+        documentation, enabling teams to track progress effectively. I’m motivated to bring structured processes
+        and collaborative problem-solving to align with organizational goals and team dynamics.
+      </p>
+    </div>
+    <div class="about-photo-wrapper">
+      <div class="about-photo-inner">
+        <img src="Garv,image.jpeg" alt="Garv Bhatia" class="about-photo" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills section -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>
+        <button class="term-btn" data-term="ba">
+          Business Analysis
+        </button>
+      </li>
+      <li>
+        <button class="term-btn" data-term="uat">
+          UAT (User Acceptance Testing)
+        </button>
+      </li>
+      <li>
+        <button class="term-btn" data-term="brd">
+          BRDs (Business Requirement Documents)
+        </button>
+      </li>
+      <li>
+        <button class="term-btn" data-term="frd">
+          FRDs (Functional Requirement Documents)
+        </button>
+      </li>
+      <li>
+        <button class="term-btn" data-term="userstory">
+          User Stories & Acceptance Criteria
+        </button>
+      </li>
+      <li>Web Development</li>
+      <li>Growth & Strategy Support</li>
+    </ul>
+
+    <!-- Definition box appears here when a skill term is clicked -->
+    <div id="definition-box" class="definition-box">
+      <h3>Click any term above to see what it means.</h3>
+      <p></p>
+    </div>
+  </section>
+
+  <!-- Projects section with FD screenshot integrated in background -->
+  <section id="projects" class="projects-section">
+    <div class="projects-inner">
+      <div class="projects-text">
+        <h2>Projects</h2>
+        <h3 class="projects-title">Fixed Deposit Request Tool (BRD)</h3>
+        <p class="projects-description">
+          A structured Business Requirement Document designed to streamline the Fixed Deposit request journey
+          for bank customers and internal teams.
+        </p>
+
+        <button id="projectHighlightsBtn" class="project-btn" type="button">
+          View key highlights
+        </button>
+
+        <!-- Project details box (shown when button is clicked) -->
+        <div id="project-details" class="definition-box project-details-box">
+          <h3>Fixed Deposit Request Tool – Key Highlights</h3>
+          <p>
+            A structured BRD created to streamline the Fixed Deposit request journey for bank customers and internal teams.
+          </p>
+          <ul>
+            <li>Captured end-to-end workflow including customer request initiation, approval, and FD creation.</li>
+            <li>Defined clear roles, validations, and exception handling to reduce manual errors.</li>
+            <li>Documented UI-level requirements and data fields for a smoother developer handover.</li>
+          </ul>
+          <p class="project-link-text">
+            You can also view the full BRD:
+            <a
+              href="https://docs.google.com/document/d/1zHQ1xpEQQx9ki0pX16vBtgCNMVuyd3L0mHdpPU98Xyw/edit?tab=t.0"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View BRD on Google Docs
+            </a>
+          </p>
+        </div>
+      </div>
+
+      <!-- FD screenshot visually blended into background on the right -->
+      <div class="projects-image-frame">
+        <div class="projects-image-glow"></div>
+        <img
+          src="./fd-tool.png"
+          alt="Fixed Deposit Request Tool Screenshot"
+          class="projects-image"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact section -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>
+      Email:
+      <a href="mailto:Bhatiagarv2003@gmail.com">Bhatiagarv2003@gmail.com</a>
+    </p>
+    <p>
+      Phone:
+      <a href="tel:+919871670479">+91 98716 70479</a>
+    </p>
+    <p>
+      LinkedIn:
+      <a href="https://www.linkedin.com/in/garv-bhatia-5b000b262/" target="_blank" rel="noopener noreferrer">
+        linkedin.com/in/garv-bhatia-5b000b262
+      </a>
+    </p>
+    <p>
+      Instagram:
+      <a href="https://www.instagram.com/garvbhatiaa/" target="_blank" rel="noopener noreferrer">
+        @garvbhatiaa
+      </a>
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2025 Garv Bhatia</p>
+  </footer>
+
+  <!-- Script: skills definitions + simple scroll to highlights -->
+  <script>
+    // ---------- Skill definitions ----------
+    const definitions = {
+      ba: {
+        title: "Business Analysis",
+        text:
+          "Business Analysis is the practice of understanding business needs, problems, and goals, and then defining clear requirements and solutions that help organizations improve processes, products, or services."
+      },
+      uat: {
+        title: "UAT (User Acceptance Testing)",
+        text:
+          "User Acceptance Testing is the final phase of testing where real users verify that a system or application works as expected in real-world scenarios before it goes live."
+      },
+      brd: {
+        title: "BRD (Business Requirement Document)",
+        text:
+          "A Business Requirement Document is a high-level document that explains the business needs, objectives, and expectations from a project. It focuses on what the business wants to achieve."
+      },
+      frd: {
+        title: "FRD (Functional Requirement Document)",
+        text:
+          "A Functional Requirement Document translates the business requirements into detailed system behavior. It describes how the system should function, including features, inputs, outputs, and rules."
+      },
+      userstory: {
+        title: "User Story & Acceptance Criteria",
+        text:
+          "A User Story is a simple description of a feature from the end-user’s perspective (e.g., “As a user, I want…”). Acceptance Criteria are clear conditions that must be met for the story to be considered complete and successful."
+      }
+    };
+
+    const buttons = document.querySelectorAll(".term-btn");
+    const defBox = document.getElementById("definition-box");
+    const defTitle = defBox.querySelector("h3");
+    const defText = defBox.querySelector("p");
+
+    buttons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const key = btn.getAttribute("data-term");
+        const def = definitions[key];
+        if (def) {
+          defTitle.textContent = def.title;
+          defText.textContent = def.text;
+        }
+      });
+    });
+
+    // ---------- Project highlights button: just smooth scroll to box ----------
+    const projectHighlightsBtn = document.getElementById("projectHighlightsBtn");
+    const projectDetailsBox = document.getElementById("project-details");
+
+    projectHighlightsBtn.addEventListener("click", () => {
+      projectDetailsBox.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    });
+  </script>
+</body>
+</html>
+
